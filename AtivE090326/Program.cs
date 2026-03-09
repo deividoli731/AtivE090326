@@ -8,6 +8,6 @@ class Program
 
         resultado = 1 + 1;
 
-        Console.WriteLine("Resultado: " + resultado);
+        Console.WriteLine("Resultado é: " + resultado);
     }
 }
